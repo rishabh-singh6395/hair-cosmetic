@@ -1,0 +1,6 @@
+{
+  "name": "Luminous Hair",
+  "description": "Professional hair care designed for clinical performance and effortless luxury.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
